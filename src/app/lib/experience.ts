@@ -203,6 +203,7 @@ const certificates: certificates[] = [
         topics: ['Retrieval-augmented generation', 'Agentic workflows and MCP', 'Fine-tuning and model evaluation', 'API design and rate limiting', 'Adversarial testing'],
         tech: 'Python',
         built: ['The Unofficial Guide', 'FitFindr', 'TakeMeter', 'Provenance Guard'],
+        cert_link: 'https://certificates.codepath.org/2f310cac-5c9d-49c0-a411-48d1b8fd2e46.pdf',
         institution_link: 'https://www.codepath.org/'
     },
     {
